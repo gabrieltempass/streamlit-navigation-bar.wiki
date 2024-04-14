@@ -5,30 +5,30 @@ command, then ``st_navbar`` must be the second one, right after it.
 
 ## Parameters
 
-**pages** : `list of str`</br>
+**pages** : `list of str`  
 A list with the name of each page that will be displayed in the navigation bar.
 
-**selected** : `str` or `None`, optional</br>
+**selected** : `str` or `None`, optional  
 The preselected page on first render. It can be a name from *pages*, the
 *logo_page* (when there is a logo) or ``None``. Defaults to the *logo_page*
 value, if there is a logo. In case there is not one, defaults to the first page
 of the *pages* list. When set to ``None``, it will initialize empty and return
 ``None`` until the user selects a page.
 
-**logo_path** : `str`, optional</br>
+**logo_path** : `str`, optional  
 The absolute path to an SVG file for a logo. It will be shown on the left side
 of the navigation bar. Defaults to ``None``, where no logo is displayed.
 
-**logo_page** : `str` or `None`, `default="Home"`</br>
+**logo_page** : `str` or `None`, `default="Home"`  
 The page value that will be returned when the logo is selected, if there is
 one. Defaults to ``"Home"``. For a non-clickable logo, set this to ``None``.
 
-**urls** : `dict of {str : str}`, optional</br>
+**urls** : `dict of {str : str}`, optional  
 A dictionary with the page name as the key and an external URL as the value,
 both as strings. The page name must be contained in the *pages* list. The URL
 will open in a new window or tab. The default is ``None``.
 
-**styles** : `dict of {str : {dict of {str : str}}`, optional</br>
+**styles** : `dict of {str : {dict of {str : str}}`, optional  
 Apply CSS styles to desired targets, through a dictionary with the HTML tag or
 pseudo-class name as the key and another dictionary to style it as the value.
 In the second dictionary, the key-value pair is the name of a CSS property and
@@ -46,7 +46,7 @@ by ``"hover"`` (if they are set to ``True`` in *options*). Currently,
 ``"hover"`` only accepts two CSS properties, they are: ``"color"`` and
 ``"background-color"``.
 
-**options** : `bool` or `dict of {str : bool}`, `default=True`</br>
+**options** : `bool` or `dict of {str : bool}`, `default=True`  
 Customize the navbar with options that can be toggled on or off. It accepts a
 dictionary with the option name as the key and a boolean as the value. The
 available options are: ``"show_menu"``, ``"show_sidebar"``, ``"fix_shadow"``
@@ -57,7 +57,7 @@ section for a description of each one.
 It is also possible to toggle all options to the same state. Simply pass
 ``True`` to *options*, which is the parameter default value, or ``False``.
 
-**adjust** : `bool`, `default=True`</br>
+**adjust** : `bool`, `default=True`  
 When set to ``True`` (default), it overrides some Streamlit behaviors and makes
 a series of CSS adjustments to display the navbar correctly.
 
@@ -69,14 +69,14 @@ necessary, make your own CSS adjustments with ``st.markdown``.
 If set to ``False``, it will also disable all adjustments made by *options*,
 regardless of whether they are on or off.
 
-**key** : `str` or `int`, optional</br>
+**key** : `str` or `int`, optional  
 A string or integer to use as a unique key for the component. If this is
 omitted, a key will be generated for the widget based on its content. Multiple
 navbars of the same type may not share the same key.
 
 ## Returns
 
-**page** : `str` or `None`</br>
+**page** : `str` or `None`  
 The page selected by the user. If there has been no interaction yet, returns
 the preselected page or ``None``.
 
@@ -171,15 +171,15 @@ short names, this value may need to be reduced.
 
 The available options and their descriptions are:
 
-`"show_menu"`</br>
+`"show_menu"`  
 Show Streamlit's menu button in the navbar.
 
-`"show_sidebar"`</br>
+`"show_sidebar"`  
 Show Streamlit's sidebar button in the navbar. However, it is still needed to
 use ``st.sidebar`` in the app, in order for the sidebar button to properly
 appear. Just like Streamlit's default behavior.
 
-`"fix_shadow"`</br>
+`"fix_shadow"`  
 Fix the shadow of the expanded sidebar, showing it no matter the window width.
 It is useful when the navbar and the sidebar have the same background color,
 which they do by default, because the shadow makes it possible to differentiate
@@ -188,7 +188,7 @@ between the two elements.
 When set to ``False``, it assumes Streamlit's default behavior, where it
 applies the shadow only when the window width is below a certain threshold.
 
-`"use_padding"`</br>
+`"use_padding"`  
 Position the body of the app, in the y axis of the window, 6rem from the top
 (if the navbar has a default height). This is the default style used by
 Streamlit. When set to ``False``, it removes this padding and positions the
