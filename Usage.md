@@ -36,8 +36,9 @@ the value it takes. The keys and values must be strings. Defaults to ``None``,
 where no custom style is applied.
 
 The available HTML tags are: ``"nav"``, ``"div"``, ``"ul"``, ``"li"``, ``"a"``,
-``"img"`` and ``"span"``. To better understand the Document Object Model, check
-the notes section.
+``"img"`` and ``"span"``. To better understand the structure, check the
+[Document Object Model](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#document-object-model)
+section.
 
 The available pseudo-classes are: ``"active"`` and ``"hover"``, which direct
 the styling to the ``"span"`` tag. The menu and sidebar buttons are only styled
@@ -49,7 +50,9 @@ by ``"hover"`` (if they are set to ``True`` in *options*). Currently,
 Customize the navbar with options that can be toggled on or off. It accepts a
 dictionary with the option name as the key and a boolean as the value. The
 available options are: ``"show_menu"``, ``"show_sidebar"``, ``"fix_shadow"``
-and ``"use_padding"``. Check the notes section for a description of each one.
+and ``"use_padding"``. Check the
+[Options](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#options)
+section for a description of each one.
 
 It is also possible to toggle all options to the same state. Simply pass
 ``True`` to *options*, which is the parameter default value, or ``False``.
