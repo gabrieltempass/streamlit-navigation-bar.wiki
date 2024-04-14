@@ -76,3 +76,90 @@ navbars of the same type may not share the same key.
 **page** : `str` or `None`</br>
 The page selected by the user. If there has been no interaction yet, returns
 the preselected page or ``None``.
+
+## Styles
+
+### CSS variables
+
+The component accepts [theme configuration options](https://docs.streamlit.io/library/advanced-features/theming)
+to be passed as [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+in the *styles* dictionary, for example:
+
+``` python
+styles = {
+    "nav": {
+        "background-color": "var(--primary-color)"
+    }
+}
+```
+
+The CSS variables that can be used are:
+
+```
+--primary-color
+--background-color
+--secondary-background-color
+--text-color
+--font
+```
+
+By default, the navbar uses in the following targets these CSS variables:
+
+``` python
+styles = {
+    "nav": {
+        "font-family": "var(--font)",
+        "background-color": "var(--secondary-background-color)"
+    },
+    "span": {
+        "color": "var(--text-color)"
+    },
+    "active": {
+        "color": "var(--text-color)"
+    }
+}
+```
+
+They can be overridden by simply passing another value to the respective target
+and CSS property in *styles*.
+
+### Document Object Model
+
+To style the navigation bar, it is important to understand its Document Object
+Model (DOM). For example, if a navbar is created with
+``pages=["Hello, World!"]`` and an SVG logo. On the frontend side, the
+component builds this DOM (simplified for readability):
+
+``` html
+<nav>
+  <div>
+    <ul>
+      <li>
+        <a>
+          <img src="svg_logo" img/>
+        </a>
+      </li>
+      <li>
+        <a>
+          <span>
+            Hello, World!
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+```
+
+Notice that the ``"a"`` tag will style both the logo and the page name.
+However, the ``"img"`` tag is unique to the logo, just as ``"span"`` is to the
+page names.
+
+### Maximum width
+
+A fundamental CSS property to adjust is the ``"max-width"`` for the ``"div"``
+tag. Because it controls how much space the page names have between them. The
+default value is ``"43.75rem"``, which works well in most cases. But if the
+navbar has a large number of pages, or longer names, it might be necessary to
+increase the maximum width. Conversely, whenever the navbar has few pages or
+short names, this value may need to be reduced.
