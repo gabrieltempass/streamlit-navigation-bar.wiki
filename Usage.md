@@ -2,3 +2,71 @@ If there is no [``st.set_page_config``](https://docs.streamlit.io/library/api-re
 command on the app page, ``st_navbar`` must be the first Streamlit command used,
 and must only be set once per page. If there is a [``st.set_page_config``](https://docs.streamlit.io/library/api-reference/utilities/st.set_page_config)
 command, then ``st_navbar`` must be the second one, right after it.
+
+## Parameters
+
+**pages** : `list of str`</br>
+A list with the name of each page that will be displayed in the navigation bar.
+
+**selected** : `str` or `None`, optional</br>
+The preselected page on first render. It can be a name from *pages*, the
+*logo_page* (when there is a logo) or ``None``. Defaults to the *logo_page*
+value, if there is a logo. In case there is not one, defaults to the first page
+of the *pages* list. When set to ``None``, it will initialize empty and return
+``None`` until the user selects a page.
+
+**logo_path** : `str`, optional</br>
+The absolute path to an SVG file for a logo. It will be shown on the left side
+of the navigation bar. Defaults to ``None``, where no logo is displayed.
+
+**logo_page** : `str` or `None`, `default="Home"`</br>
+The page value that will be returned when the logo is selected, if there is
+one. Defaults to ``"Home"``. For a non-clickable logo, set this to ``None``.
+
+**urls** : `dict of {str : str}`, optional</br>
+A dictionary with the page name as the key and an external URL as the value,
+both as strings. The page name must be contained in the *pages* list. The URL
+will open in a new window or tab. The default is ``None``.
+
+**styles** : `dict of {str : {dict of {str : str}}`, optional</br>
+Apply CSS styles to desired targets, through a dictionary with the HTML tag or
+pseudo-class name as the key and another dictionary to style it as the value.
+In the second dictionary, the key-value pair is the name of a CSS property and
+the value it takes. The keys and values must be strings. Defaults to ``None``,
+where no custom style is applied.
+
+The available HTML tags are: ``"nav"``, ``"div"``, ``"ul"``, ``"li"``, ``"a"``,
+``"img"`` and ``"span"``. To better understand the Document Object Model, check
+the notes section.
+
+The available pseudo-classes are: ``"active"`` and ``"hover"``, which direct
+the styling to the ``"span"`` tag. The menu and sidebar buttons are only styled
+by ``"hover"`` (if they are set to ``True`` in *options*). Currently,
+``"hover"`` only accepts two CSS properties, they are: ``"color"`` and
+``"background-color"``.
+
+**options** : `bool` or `dict of {str : bool}`, `default=True`</br>
+Customize the navbar with options that can be toggled on or off. It accepts a
+dictionary with the option name as the key and a boolean as the value. The
+available options are: ``"show_menu"``, ``"show_sidebar"``, ``"fix_shadow"``
+and ``"use_padding"``. Check the notes section for a description of each one.
+
+It is also possible to toggle all options to the same state. Simply pass
+``True`` to *options*, which is the parameter default value, or ``False``.
+
+**adjust** : `bool`, `default=True`</br>
+When set to ``True`` (default), it overrides some Streamlit behaviors and makes
+a series of CSS adjustments to display the navbar correctly.
+
+In most cases, the CSS adjustments do not interfere with the rest of the web
+app, however there could be some situations where this occurs. If this happens,
+or it is desired to disable all of them, pass ``False`` to *adjust* and, when
+necessary, make your own CSS adjustments with ``st.markdown``.
+
+If set to ``False``, it will also disable all adjustments made by *options*,
+regardless of whether they are on or off.
+
+**key** : `str` or `int`, optional</br>
+A string or integer to use as a unique key for the component. If this is
+omitted, a key will be generated for the widget based on its content. Multiple
+navbars of the same type may not share the same key.
