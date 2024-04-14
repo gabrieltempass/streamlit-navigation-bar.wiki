@@ -163,3 +163,30 @@ default value is ``"43.75rem"``, which works well in most cases. But if the
 navbar has a large number of pages, or longer names, it might be necessary to
 increase the maximum width. Conversely, whenever the navbar has few pages or
 short names, this value may need to be reduced.
+
+## Options
+
+The available options and their descriptions are:
+
+`"show_menu"`</br>
+Show Streamlit's menu button in the navbar.
+
+`"show_sidebar"`</br>
+Show Streamlit's sidebar button in the navbar. However, it is still needed to
+use ``st.sidebar`` in the app, in order for the sidebar button to properly
+appear. Just like Streamlit's default behavior.
+
+`"fix_shadow"`</br>
+Fix the shadow of the expanded sidebar, showing it no matter the window width.
+It is useful when the navbar and the sidebar have the same background color,
+which they do by default, because the shadow makes it possible to differentiate
+between the two elements.
+
+When set to ``False``, it assumes Streamlit's default behavior, where it
+applies the shadow only when the window width is below a certain threshold.
+
+`"use_padding"`</br>
+Position the body of the app, in the y axis of the window, 6rem from the top
+(if the navbar has a default height). This is the default style used by
+Streamlit. When set to ``False``, it removes this padding and positions the
+body right below the navbar.
