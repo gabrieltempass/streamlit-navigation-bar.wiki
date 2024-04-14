@@ -70,3 +70,9 @@ regardless of whether they are on or off.
 A string or integer to use as a unique key for the component. If this is
 omitted, a key will be generated for the widget based on its content. Multiple
 navbars of the same type may not share the same key.
+
+## Returns
+
+**page** : `str` or `None`</br>
+The page selected by the user. If there has been no interaction yet, returns
+the preselected page or ``None``.
