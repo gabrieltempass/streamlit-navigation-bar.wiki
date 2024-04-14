@@ -1,3 +1,5 @@
+## Basic
+
 A basic example:
 ``` python
 import streamlit as st
@@ -9,6 +11,8 @@ st.write(page)
 [![Example 1](https://github.com/gabrieltempass/streamlit-navigation-bar/raw/main/images/st_navbar_1.gif)](https://st-navbar-1.streamlit.app/)
 [**[App]**](https://st-navbar-1.streamlit.app/) 
 [**[Source]**](https://github.com/gabrieltempass/streamlit-navigation-bar/blob/main/examples/st_navbar_1/streamlit_app.py)
+
+## Sidebar and custom style
 
 An example with a sidebar and applying a custom style:
 ``` python
@@ -47,6 +51,8 @@ with st.sidebar:
 [![Example 2](https://github.com/gabrieltempass/streamlit-navigation-bar/raw/main/images/st_navbar_2.gif)](https://st-navbar-2.streamlit.app/)
 [**[App]**](https://st-navbar-2.streamlit.app/) 
 [**[Source]**](https://github.com/gabrieltempass/streamlit-navigation-bar/blob/main/examples/st_navbar_2/streamlit_app.py)
+
+## Logo, external URL and multipages
 
 An example using a logo, an external URL, multiple pages with content, among
 other things:
