@@ -5,7 +5,7 @@ Here, you have the complete wiki of the Streamlit Navigation Bar. Including a do
 ### Documentation
 
 [Official documentation](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage): learn how to use the navbar and browse our API reference  
-[Roadmap](https://github.com/streamlit/streamlit/wiki/Roadmap): check out what what we're planning on releasing next  
+[Roadmap](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Roadmap): check out what what we're planning on releasing next  
 
 ### Questions and discussions
 
