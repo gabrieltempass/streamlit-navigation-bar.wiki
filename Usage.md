@@ -82,6 +82,38 @@ the preselected page or ``None``.
 
 ## Styles
 
+### Document Object Model
+
+To style the navigation bar, it is important to understand its Document Object
+Model (DOM). For example, if a navbar is created with
+``pages=["Hello, World!"]`` and an SVG logo. On the frontend side, the
+component builds this DOM (simplified for readability):
+
+``` html
+<nav>
+  <div>
+    <ul>
+      <li>
+        <a>
+          <img src="svg_logo" img/>
+        </a>
+      </li>
+      <li>
+        <a>
+          <span>
+            Hello, World!
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+```
+
+Notice that the ``"a"`` tag will style both the logo and the page name.
+However, the ``"img"`` tag is unique to the logo, just as ``"span"`` is to the
+page names.
+
 ### CSS variables
 
 The component accepts [theme configuration options](https://docs.streamlit.io/library/advanced-features/theming)
@@ -125,38 +157,6 @@ styles = {
 
 They can be overridden by simply passing another value to the respective target
 and CSS property in *styles*.
-
-### Document Object Model
-
-To style the navigation bar, it is important to understand its Document Object
-Model (DOM). For example, if a navbar is created with
-``pages=["Hello, World!"]`` and an SVG logo. On the frontend side, the
-component builds this DOM (simplified for readability):
-
-``` html
-<nav>
-  <div>
-    <ul>
-      <li>
-        <a>
-          <img src="svg_logo" img/>
-        </a>
-      </li>
-      <li>
-        <a>
-          <span>
-            Hello, World!
-          </span>
-        </a>
-      </li>
-    </ul>
-  </div>
-</nav>
-```
-
-Notice that the ``"a"`` tag will style both the logo and the page name.
-However, the ``"img"`` tag is unique to the logo, just as ``"span"`` is to the
-page names.
 
 ### Maximum width
 
