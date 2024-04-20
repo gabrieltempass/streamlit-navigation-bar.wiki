@@ -114,6 +114,66 @@ Notice that the ``"a"`` tag will style both the logo and the page name.
 However, the ``"img"`` tag is unique to the logo, just as ``"span"`` is to the
 page names.
 
+### Default style
+
+``` css
+/* HTML tags */
+nav {
+  align-items: center;
+  background-color: var(--secondary-background-color);
+  display: flex;
+  font-family: var(--font);
+  height: 2.875rem;
+  justify-content: center;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+div {
+  max-width: 43.75rem;
+  width: 100%;
+}
+ul {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+li {
+  align-items: center;
+  display: flex;
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+img {
+  display: flex;
+  height: 1.875rem;
+}
+span {
+  color: var(--text-color);
+  display: block;
+  text-align: center;
+}
+
+/* Pseudo-class */
+.active {
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+/* Stop the page names from moving when the active one is set to bold */
+span::before {
+  content: attr(data-text);
+  display: flex;
+  font-weight: bold;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  visibility: hidden;
+}
+```
+
 ### CSS variables
 
 The component accepts [theme configuration options](https://docs.streamlit.io/library/advanced-features/theming)
