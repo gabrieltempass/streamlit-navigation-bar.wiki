@@ -16,6 +16,6 @@ Here, you have the complete wiki of the Streamlit Navigation Bar. Including a do
 
 [Bug report](https://github.com/gabrieltempass/streamlit-navigation-bar/issues/new?assignees=&labels=bug&projects=&template=bug_report.yml): create a report to help us improve  
 [Feature request](https://github.com/gabrieltempass/streamlit-navigation-bar/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yml): suggest an idea for this project  
-[Contribution guide](https://github.com/streamlit/streamlit/wiki/Contributing): learn about how to contribute to the project  
+[Contribution guide](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Contributing): learn about how to contribute to the project  
 
 
