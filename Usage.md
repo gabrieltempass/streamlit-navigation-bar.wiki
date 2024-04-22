@@ -196,8 +196,8 @@ span:active {
   font-weight: bold;
 }
 span:hover {
-  background-color: transparent !important;
-  color: var(--text-color) !important;
+  background-color: transparent;
+  color: var(--text-color);
 }
 ```
 
