@@ -40,9 +40,8 @@ The available HTML tags are: ``"nav"``, ``"div"``, ``"ul"``, ``"li"``, ``"a"``,
 [Document Object Model](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#document-object-model)
 section.
 
-The available pseudo-classes are: ``"active"`` and ``"hover"``. They are not
-really pseudo-classes, but act similarly, and direct the styling to the
-``"span"`` tag. The menu and sidebar buttons are only styled
+The available pseudo-classes are: ``"active"`` and ``"hover"``, which direct
+the styling to the ``"span"`` tag. The menu and sidebar buttons are only styled
 by ``"hover"`` (if they are set to ``True`` in *options*). Currently,
 ``"hover"`` only accepts two CSS properties, they are: ``"color"`` and
 ``"background-color"``.
