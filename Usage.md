@@ -204,20 +204,6 @@ span:hover {
 They can be overridden by simply passing another value to the respective target
 and CSS property in *styles*.
 
-``` css
-/* Stop the page names from moving when the active one is set to bold */
-span::before {
-  content: attr(data-text);
-  display: flex;
-  font-weight: bold;
-  height: 0;
-  overflow: hidden;
-  pointer-events: none;
-  user-select: none;
-  visibility: hidden;
-}
-```
-
 ### Maximum width
 
 A fundamental CSS property to adjust is the ``"max-width"`` for the ``"div"``
