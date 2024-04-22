@@ -146,6 +146,10 @@ has its HTML tags styled with the following CSS properties:
 
 ``` css
 /* HTML tags */
+* {
+  margin: 0;
+  padding: 0;
+}
 nav {
   align-items: center;
   background-color: var(--secondary-background-color);
@@ -185,7 +189,7 @@ span {
 ```
 
 As for the [pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes),
-they have different internal implementation. But to understand their default
+they have a different internal implementation. But to understand their default
 style, think of it as this (simplified for readability):
 
 ``` css
