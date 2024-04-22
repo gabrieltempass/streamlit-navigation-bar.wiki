@@ -32,8 +32,10 @@ will open in a new window or tab. The default is ``None``.
 Apply CSS styles to desired targets, through a dictionary with the HTML tag or
 pseudo-class name as the key and another dictionary to style it as the value.
 In the second dictionary, the key-value pair is the name of a CSS property and
-the value it takes. The keys and values must be strings. Defaults to ``None``,
-where no custom style is applied.
+the value it takes. It accepts [CSS variables](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#css-variables)
+to be passed as values. The keys and values must be in string format. Defaults
+to ``None``, where just the [default style](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#default-style)
+is applied.
 
 The available HTML tags are: ``"nav"``, ``"div"``, ``"ul"``, ``"li"``, ``"a"``,
 ``"img"`` and ``"span"``. To better understand the structure, check the
