@@ -185,8 +185,8 @@ span {
 ```
 
 As for the [pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes),
-internally they are implemented differently, but to understand them, it helps to
-think that their default style works like this:
+they have different internal implementation. But to understand their default
+style, think of it as this (simplified for readability):
 
 ``` css
 /* Pseudo-classes */
