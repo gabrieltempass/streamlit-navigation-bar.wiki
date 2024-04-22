@@ -204,8 +204,9 @@ span:hover {
 }
 ```
 
-These styles can be overridden by simply passing another value to the
-respective target and CSS property in the *styles* parameter.
+These HTML tags and pseudo-classes styles can be overridden, by simply passing
+another value to the respective target and CSS property in the *styles*
+parameter.
 
 ### Maximum width
 
@@ -232,10 +233,9 @@ appear. Just like Streamlit's default behavior.
 Fix the shadow of the expanded sidebar, showing it no matter the window width.
 It is useful when the navbar and the sidebar have the same background color,
 which they do by default, because the shadow makes it possible to differentiate
-between the two elements.
-
-When set to ``False``, it assumes Streamlit's default behavior, where it
-applies the shadow only when the window width is below a certain threshold.
+between the two elements. When set to ``False``, it assumes Streamlit's default
+behavior, where it applies the shadow only when the window width is below a
+certain threshold.
 
 `"use_padding"`  
 Position the body of the app, in the y axis of the window, 6rem from the top
