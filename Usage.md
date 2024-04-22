@@ -114,7 +114,35 @@ Notice that the ``"a"`` tag will style both the logo and the page name.
 However, the ``"img"`` tag is unique to the logo, just as ``"span"`` is to the
 page names.
 
+### CSS variables
+
+The component accepts [theme configuration options](https://docs.streamlit.io/library/advanced-features/theming)
+to be passed as [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+in the *styles* dictionary, for example:
+
+``` python
+styles = {
+    "nav": {
+        "background-color": "var(--primary-color)"
+    }
+}
+```
+
+The CSS variables that can be used are:
+
+```
+--primary-color
+--background-color
+--secondary-background-color
+--text-color
+--font
+```
+
 ### Default style
+
+The default navbar, which can be seen in the
+[basic example](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Examples#basic),
+has its HTML tags styled with the following CSS properties:
 
 ``` css
 /* HTML tags */
@@ -154,13 +182,21 @@ span {
   display: block;
   text-align: center;
 }
+```
 
+``` css
 /* Pseudo-class */
-.active {
+span:hover {
+  color: v-bind(color) !important;
+  background-color: v-bind(bgColor) !important;
+}
+span:active {
   color: var(--text-color);
   font-weight: bold;
 }
+```
 
+``` css
 /* Stop the page names from moving when the active one is set to bold */
 span::before {
   content: attr(data-text);
@@ -171,47 +207,6 @@ span::before {
   pointer-events: none;
   user-select: none;
   visibility: hidden;
-}
-```
-
-### CSS variables
-
-The component accepts [theme configuration options](https://docs.streamlit.io/library/advanced-features/theming)
-to be passed as [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
-in the *styles* dictionary, for example:
-
-``` python
-styles = {
-    "nav": {
-        "background-color": "var(--primary-color)"
-    }
-}
-```
-
-The CSS variables that can be used are:
-
-```
---primary-color
---background-color
---secondary-background-color
---text-color
---font
-```
-
-By default, the navbar uses in the following targets these CSS variables:
-
-``` python
-styles = {
-    "nav": {
-        "font-family": "var(--font)",
-        "background-color": "var(--secondary-background-color)"
-    },
-    "span": {
-        "color": "var(--text-color)"
-    },
-    "active": {
-        "color": "var(--text-color)"
-    }
 }
 ```
 
