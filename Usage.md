@@ -186,7 +186,7 @@ span {
 ```
 
 As for the [pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes),
-internally they are implemented differently, but it helps to understand, to
+internally they are implemented differently, but to understand them, it helps to
 think that their default style works like this:
 
 ``` css
@@ -201,8 +201,8 @@ span:hover {
 }
 ```
 
-They can be overridden by simply passing another value to the respective target
-and CSS property in *styles*.
+These styles can be overridden by simply passing another value to the
+respective target and CSS property in the *styles* parameter.
 
 ### Maximum width
 
