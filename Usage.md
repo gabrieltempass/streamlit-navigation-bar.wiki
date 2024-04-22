@@ -40,8 +40,9 @@ The available HTML tags are: ``"nav"``, ``"div"``, ``"ul"``, ``"li"``, ``"a"``,
 [Document Object Model](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#document-object-model)
 section.
 
-The available pseudo-classes are: ``"active"`` and ``"hover"``, which direct
-the styling to the ``"span"`` tag. The menu and sidebar buttons are only styled
+The available pseudo-classes are: ``"active"`` and ``"hover"``. They are not
+really pseudo-classes, but act similarly, and direct the styling to the
+``"span"`` tag. The menu and sidebar buttons are only styled
 by ``"hover"`` (if they are set to ``True`` in *options*). Currently,
 ``"hover"`` only accepts two CSS properties, they are: ``"color"`` and
 ``"background-color"``.
@@ -184,17 +185,24 @@ span {
 }
 ```
 
+As for the [pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes),
+internally they are implemented differently, but it helps to understand, to
+think that their default style works like this:
+
 ``` css
-/* Pseudo-class */
-span:hover {
-  color: v-bind(color) !important;
-  background-color: v-bind(bgColor) !important;
-}
+/* Pseudo-classes */
 span:active {
   color: var(--text-color);
   font-weight: bold;
 }
+span:hover {
+  background-color: transparent !important;
+  color: var(--text-color) !important;
+}
 ```
+
+They can be overridden by simply passing another value to the respective target
+and CSS property in *styles*.
 
 ``` css
 /* Stop the page names from moving when the active one is set to bold */
@@ -209,9 +217,6 @@ span::before {
   visibility: hidden;
 }
 ```
-
-They can be overridden by simply passing another value to the respective target
-and CSS property in *styles*.
 
 ### Maximum width
 
