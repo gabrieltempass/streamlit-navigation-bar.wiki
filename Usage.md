@@ -28,7 +28,7 @@ A dictionary with the page name as the key and an external URL as the value,
 both as strings. The page name must be contained in the *pages* list. The URL
 will open in a new window or tab. The default is ``None``.
 
-**styles** : `dict of {str : {dict of {str : str}}`, optional  
+**styles** : `dict of {str : dict of {str : str}}`, optional  
 Apply CSS styles to desired targets, through a dictionary with the HTML tag or
 pseudo-class name as the key and another dictionary to style it as the value.
 In the second dictionary, the key-value pair is the name of a CSS property and
