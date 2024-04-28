@@ -88,7 +88,7 @@ the preselected page or ``None``.
 
 To style the navigation bar, it is important to understand its Document Object
 Model (DOM). For example, if a navbar is created with
-``pages=["Hello, World!"]`` and an SVG logo. On the frontend side, the
+``pages=["Page one", "Page two"]`` and an SVG logo. On the frontend side, the
 component builds this DOM (simplified for readability):
 
 ``` html
@@ -102,9 +102,12 @@ component builds this DOM (simplified for readability):
       </li>
       <li>
         <a>
-          <span>
-            Hello, World!
-          </span>
+          <span>Page one</span>
+        </a>
+      </li>
+      <li>
+        <a>
+          <span>Page two</span>
         </a>
       </li>
     </ul>
