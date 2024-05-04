@@ -1,3 +1,7 @@
+## Usage
+
+Place a navigation bar in your Streamlit app.
+
 If there is no [``st.set_page_config``](https://docs.streamlit.io/library/api-reference/utilities/st.set_page_config)
 command on the app page, ``st_navbar`` must be the first Streamlit command used,
 and must only be set once per page. If there is a [``st.set_page_config``](https://docs.streamlit.io/library/api-reference/utilities/st.set_page_config)
@@ -32,9 +36,8 @@ will open in a new window or tab. The default is ``None``.
 Apply CSS styles to desired targets, through a dictionary with the HTML tag or
 pseudo-class name as the key and another dictionary to style it as the value.
 In the second dictionary, the key-value pair is the name of a CSS property and
-the value it takes. It accepts [CSS variables](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#css-variables)
-to be passed as values. The keys and values must be in string format. Defaults
-to ``None``, where just the [default style](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#default-style)
+the value it takes, both in string format. It accepts [CSS variables](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#css-variables)
+to be passed as values. Defaults to ``None``, where just the [default style](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#default-style)
 is applied.
 
 The available HTML tags are: ``"nav"``, ``"div"``, ``"ul"``, ``"li"``, ``"a"``,
@@ -51,8 +54,8 @@ by ``"hover"`` (if they are set to ``True`` in *options*). Currently,
 **options** : `bool` or `dict of {str : bool}`, `default=True`  
 Customize the navbar with options that can be toggled on or off. It accepts a
 dictionary with the option name as the key and a boolean as the value. The
-available options are: ``"show_menu"``, ``"show_sidebar"``, ``"fix_shadow"``
-and ``"use_padding"``. Check the
+available options are: ``"show_menu"``, ``"show_sidebar"``, ``"hide_nav"``,
+``"fix_shadow"`` and ``"use_padding"``. Check the
 [Options](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage#options)
 section for a description of each one.
 
@@ -66,7 +69,7 @@ a series of CSS adjustments to display the navbar correctly.
 In most cases, the CSS adjustments do not interfere with the rest of the web
 app, however there could be some situations where this occurs. If this happens,
 or it is desired to disable all of them, pass ``False`` to *adjust* and, when
-necessary, make your own CSS adjustments with ``st.markdown``.
+necessary, make your own CSS adjustments with [``st.html``](https://docs.streamlit.io/develop/api-reference/utilities/st.html).
 
 If set to ``False``, it will also disable all adjustments made by *options*,
 regardless of whether they are on or off.
@@ -227,12 +230,19 @@ short names, this value may need to be reduced.
 The available options and their descriptions are:
 
 `"show_menu"`  
-Show Streamlit's menu button in the navbar.
+Show Streamlit's menu button in the navbar. When set to ``False``, it hides the
+button.
 
 `"show_sidebar"`  
 Show Streamlit's sidebar button in the navbar. However, it is still needed to
 use ``st.sidebar`` in the app, in order for the sidebar button to properly
-appear. Just like Streamlit's default behavior.
+appear. Just like Streamlit's default behavior. When set to ``False``, it hides
+the button.
+
+`"hide_nav"`  
+Hide the sidebar navigation widget that Streamlit creates for multipage apps.
+When set to ``False``, it resumes Streamlit's default behavior and shows the
+widget.
 
 `"fix_shadow"`  
 Fix the shadow of the expanded sidebar, showing it no matter the window width.
