@@ -263,7 +263,7 @@ Fix the shadow of the expanded sidebar, showing it no matter the window width. I
 </table>
 
 `"use_padding"`  
-Position the body of the app, in the y axis of the window, 6rem from the top (if the navbar has a default height). This is the default style used by Streamlit. When toggled off it removes this padding and positions the body right below the navbar.
+Position the body of the app, in the y axis of the window, `6rem` from the top (if the navbar has a default height). This is the default style used by Streamlit. When toggled off it removes this padding and positions the body right below the navbar.
 
 <table>
   <tr>

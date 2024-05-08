@@ -4,8 +4,22 @@ Here, you have the complete wiki of the Streamlit Navigation Bar. Including a do
 
 ### Documentation
 
-[Official documentation](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Usage): learn how to use the navbar and browse our API reference  
-[Roadmap](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Roadmap): check out what what we're planning on releasing next  
+* [API reference](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference)
+    * [Usage](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#usage)
+    * [Parameters](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#parameters)
+    * [Returns](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#returns)
+    * [Styles](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#styles)
+        * [Document Object Model](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#document-object-model)
+        * [CSS variables](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#css-variables)
+        * [Default style](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#default-style)
+        * [Maximum width](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#maximum-width)
+    * [Options](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/API-reference#options)
+* [Multipage](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Multipage)
+    * [Streamlit's structure](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Multipage#streamlits-structure)
+    * [Recommended structure](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Multipage#recommended-structure)
+* [Examples](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Examples)
+* [Roadmap](https://github.com/gabrieltempass/streamlit-navigation-bar/wiki/Roadmap)
+
 
 ### Questions and discussions
 
